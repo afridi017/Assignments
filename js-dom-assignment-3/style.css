@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333333;
+  padding: 20px;
+}
+
+.profile-header {
+  background: #1e293b;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 20px;
+  border-radius: 10px;
+  max-width: 750px;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header h1 {
+  font-size: 24px;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 6px;
+}
+
+.location {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 12px;
+}
+
+.contact-links a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.contact-links a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.assignment-title {
+  text-align: center;
+  font-size: 20px;
+  color: #0f172a;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid #2563eb;
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #e0e7ff;
+  color: #3730a3;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.card h3 {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+.img-wrapper {
+  margin-bottom: 12px;
+}
+
+.img-wrapper img {
+  border-radius: 6px;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #e2e8f0;
+}
+
+.info-note {
+  font-size: 13px;
+  color: #64748b;
+  font-style: italic;
+}
+
+.btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 9px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-secondary {
+  background-color: #0284c7;
+}
+
+.btn-secondary:hover {
+  background-color: #0369a1;
+}
+
+.btn-accent {
+  background-color: #d97706;
+}
+
+.btn-accent:hover {
+  background-color: #b45309;
+}
+
+.custom-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.custom-input:disabled {
+  background-color: #f1f5f9;
+  cursor: not-allowed;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.status-box {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #f8fafc;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+a {
+  color: #2563eb;
+  font-weight: 500;
+}

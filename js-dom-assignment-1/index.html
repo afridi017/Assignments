@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IB AFRIDI - JS DOM Assignment #1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Personal Branding Header -->
+    <header class="profile-header">
+      <h1>IB AFRIDI</h1>
+      <p class="subtitle">
+        Cybersecurity Enthusiast · Web Developer · Python Tool Developer
+      </p>
+      <p class="location">📍 Peshawar, KPK, Pakistan</p>
+      <div class="contact-links">
+        <a href="mailto:ib.afridi.cs@gmail.com">Email</a> •
+        <a href="https://ib-afridi.netlify.app" target="_blank">Portfolio</a> •
+        <a href="https://github.com/afridi017" target="_blank">GitHub</a> •
+        <a href="https://linkedin.com/in/ishaqafridi017" target="_blank"
+          >LinkedIn</a
+        >
+      </div>
+    </header>
+
+    <main class="container">
+      <h2 class="assignment-title">
+        JavaScript DOM Assignment #1 – DOM Basics
+      </h2>
+
+      <!-- Task 1 Card -->
+      <section class="card">
+        <span class="badge">Task 1</span>
+        <h3>Change Text Using JavaScript</h3>
+        <h1 id="mainHeading">Hello World</h1>
+      </section>
+
+      <!-- Task 2 Card -->
+      <section class="card">
+        <span class="badge">Task 2</span>
+        <h3>Change Paragraph Text on Button Click</h3>
+        <p id="task2Paragraph">This is a paragraph</p>
+        <button id="task2Btn" class="btn">Change Text</button>
+      </section>
+
+      <!-- Task 3 Card -->
+      <section class="card">
+        <span class="badge">Task 3</span>
+        <h3>Change Background Color on Button Click</h3>
+        <p>Click below to change page background color:</p>
+        <button id="task3Btn" class="btn btn-secondary">
+          Change Background
+        </button>
+      </section>
+
+      <!-- Task 4 Card -->
+      <section class="card">
+        <span class="badge">Task 4</span>
+        <h3>Show Alert Message on Button Click</h3>
+        <p>Click to test JS event handling:</p>
+        <button id="task4Btn" class="btn btn-accent">Show Alert</button>
+      </section>
+
+      <!-- Task 5 Card -->
+      <section class="card">
+        <span class="badge">Task 5</span>
+        <h3>Update Text Using Input Field</h3>
+        <div class="input-group">
+          <input
+            type="text"
+            id="userInput"
+            placeholder="Type something custom here..."
+          />
+          <button id="task5Btn" class="btn">Update Text</button>
+        </div>
+        <p id="task5Paragraph" class="output-text">
+          Original paragraph text will change when you submit.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IB AFRIDI - JS DOM Assignment #3</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Personal Branding Header -->
+    <header class="profile-header">
+      <h1>IB AFRIDI</h1>
+      <p class="subtitle">
+        Cybersecurity Enthusiast · Web Developer · Python Tool Developer
+      </p>
+      <p class="location">📍 Peshawar, KPK, Pakistan</p>
+      <div class="contact-links">
+        <a href="mailto:ib.afridi.cs@gmail.com">Email</a> •
+        <a href="https://ib-afridi.netlify.app" target="_blank">Portfolio</a> •
+        <a href="https://github.com/afridi017" target="_blank">GitHub</a> •
+        <a href="https://linkedin.com/in/ishaqafridi017" target="_blank"
+          >LinkedIn</a
+        >
+      </div>
+    </header>
+
+    <main class="container">
+      <h2 class="assignment-title">
+        JavaScript DOM Assignment #3 – Attribute Manipulation
+      </h2>
+
+      <!-- Task 1 Card -->
+      <section class="card">
+        <span class="badge">Task 1</span>
+        <h3>Get an Attribute Value</h3>
+        <div class="img-wrapper">
+          <img
+            id="task1Image"
+            src="https://picsum.photos/id/10/300/150"
+            alt="Sample Landscape"
+          />
+        </div>
+        <p class="info-note">Source path logged in developer console (F12).</p>
+      </section>
+
+      <!-- Task 2 Card -->
+      <section class="card">
+        <span class="badge">Task 2</span>
+        <h3>Change Image Source</h3>
+        <div class="img-wrapper">
+          <img
+            id="task2Image"
+            src="https://picsum.photos/id/1060/300/150"
+            alt="Initial Image"
+          />
+        </div>
+        <button id="changeImgBtn" class="btn">Change Image</button>
+      </section>
+
+      <!-- Task 3 Card -->
+      <section class="card">
+        <span class="badge">Task 3</span>
+        <h3>Set Attribute to Input Field</h3>
+        <p>Placeholder set dynamically via JS:</p>
+        <input type="text" id="task3Input" class="custom-input" />
+      </section>
+
+      <!-- Task 4 Card -->
+      <section class="card">
+        <span class="badge">Task 4</span>
+        <h3>Remove an Attribute</h3>
+        <div class="input-group">
+          <input
+            type="text"
+            id="task4Input"
+            class="custom-input"
+            value="Currently Disabled Input"
+            disabled
+          />
+          <button id="enableInputBtn" class="btn btn-accent">
+            Enable Input
+          </button>
+        </div>
+      </section>
+
+      <!-- Task 5 Card -->
+      <section class="card">
+        <span class="badge">Task 5</span>
+        <h3>Check if Attribute Exists</h3>
+        <p id="task5Paragraph">
+          This paragraph is being checked for a 'class' attribute.
+        </p>
+        <div id="attributeStatus" class="status-box">
+          Status output will render here...
+        </div>
+      </section>
+
+      <!-- Task 6 Card -->
+      <section class="card">
+        <span class="badge">Task 6</span>
+        <h3>Change Link Destination</h3>
+        <p>
+          Target URL:
+          <a id="task6Link" href="https://google.com" target="_blank"
+            >https://google.com</a
+          >
+        </p>
+        <button id="changeLinkBtn" class="btn btn-secondary">
+          Change Link
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IB AFRIDI - JS DOM Assignment #5</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Personal Branding Header -->
+    <header class="profile-header">
+      <h1>IB AFRIDI</h1>
+      <p class="subtitle">
+        Cybersecurity Enthusiast · Web Developer · Python Tool Developer
+      </p>
+      <p class="location">📍 Peshawar, KPK, Pakistan</p>
+      <div class="contact-links">
+        <a href="mailto:ib.afridi.cs@gmail.com">Email</a> •
+        <a href="https://ib-afridi.netlify.app" target="_blank">Portfolio</a> •
+        <a href="https://github.com/afridi017" target="_blank">GitHub</a> •
+        <a href="https://linkedin.com/in/ishaqafridi017" target="_blank"
+          >LinkedIn</a
+        >
+      </div>
+    </header>
+
+    <main class="container">
+      <h2 class="assignment-title">
+        JavaScript DOM Assignment #5 – Event Listeners
+      </h2>
+
+      <!-- Task 1 Card -->
+      <section class="card">
+        <span class="badge">Task 1</span>
+        <h3>Button Click Event</h3>
+        <p>Click the button to test standard click listener:</p>
+        <button id="alertBtn" class="btn">Click Me</button>
+      </section>
+
+      <!-- Task 2 Card -->
+      <section class="card">
+        <span class="badge">Task 2</span>
+        <h3>Change Text on Click</h3>
+        <p id="task2Paragraph" class="display-box">Original Paragraph Text</p>
+        <button id="changeTextBtn" class="btn btn-secondary">
+          Change Text
+        </button>
+      </section>
+
+      <!-- Task 3 Card -->
+      <section class="card">
+        <span class="badge">Task 3</span>
+        <h3>Background Color Change</h3>
+        <p>Click to change body background color dynamically:</p>
+        <button id="bgChangeBtn" class="btn btn-accent">
+          Change Background
+        </button>
+      </section>
+
+      <!-- Task 4 Card -->
+      <section class="card">
+        <span class="badge">Task 4</span>
+        <h3>Input Event (Live Typing)</h3>
+        <input
+          type="text"
+          id="liveInput"
+          class="custom-input"
+          placeholder="Type something here live..."
+        />
+        <p id="liveOutput" class="live-preview">
+          Live preview will appear here...
+        </p>
+      </section>
+
+      <!-- Task 5 Card -->
+      <section class="card">
+        <span class="badge">Task 5</span>
+        <h3>Mouse Events</h3>
+        <p>Hover mouse over the box below:</p>
+        <div id="hoverBox" class="interactive-box">Hover Over Me!</div>
+      </section>
+
+      <!-- Task 6 Card -->
+      <section class="card">
+        <span class="badge">Task 6</span>
+        <h3>Double Click Event</h3>
+        <p>Perform a double-click on this button:</p>
+        <button id="dblClickBtn" class="btn btn-dark">Double Click Me</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
