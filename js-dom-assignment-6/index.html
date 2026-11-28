@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>IB Afridi | DOM Assignment 6</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <main class="card">
+      <header class="card-header">
+        <p class="badge">JavaScript DOM — Assignment #6</p>
+
+        <h1>IB AFRIDI</h1>
+
+        <p class="role">
+          Cybersecurity Enthusiast · Web Developer · Python Tool Developer
+        </p>
+      </header>
+
+      <h2>Form Events &amp; Validation</h2>
+      <p class="intro">Enter your details to test form validation.</p>
+
+      <!-- Validation is handled by script.js instead of browser pop-ups. -->
+      <form id="validation-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="e.g., IB Afridi"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="e.g., ib.afridi.cs@gmail.com"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter at least 6 characters"
+            autocomplete="new-password"
+            aria-describedby="password-hint"
+            required
+          />
+
+          <small id="password-hint">
+            Password must contain at least 6 characters.
+          </small>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="submit-button">Submit Form</button>
+
+          <button type="reset" class="reset-button">Reset</button>
+        </div>
+      </form>
+
+      <!-- Task 5: Messages appear in this paragraph below the form. -->
+      <p
+        id="form-message"
+        class="message"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      ></p>
+
+      <p class="demo-note">
+        Practice form only. This page does not submit or store your information.
+      </p>
+
+      <footer class="card-footer">
+        <p>Peshawar, Khyber Pakhtunkhwa, Pakistan</p>
+
+        <a href="mailto:ib.afridi.cs@gmail.com"> ib.afridi.cs@gmail.com </a>
+
+        <div class="profile-links">
+          <a href="https://ib-afridi.netlify.app">Portfolio</a>
+          <a href="https://github.com/afridi017">GitHub</a>
+          <a href="https://linkedin.com/in/ishaqafridi017">LinkedIn</a>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

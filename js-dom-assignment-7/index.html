@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>IB Afridi | DOM Assignment #7</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <main class="page">
+      <article class="card">
+        <header class="profile-header">
+          <p class="assignment-label">JavaScript DOM · Assignment #7</p>
+
+          <h1>IB AFRIDI</h1>
+
+          <p class="profile-title">
+            Cybersecurity Enthusiast · Web Developer · Python Tool Developer
+          </p>
+        </header>
+
+        <section class="todo-section" aria-labelledby="todo-title">
+          <h2 id="todo-title">Dynamic Item List</h2>
+
+          <p id="interaction-help" class="instructions">
+            Add an item below. Single-click it to delete it, or double-click it
+            to toggle its completed status. Single-click deletion waits briefly
+            so a double-click can be detected.
+          </p>
+
+          <form id="item-form" novalidate>
+            <label for="item-input">Item name</label>
+
+            <div class="input-row">
+              <input
+                type="text"
+                id="item-input"
+                name="item"
+                placeholder="e.g., Practice JavaScript DOM"
+                autocomplete="off"
+                aria-describedby="interaction-help"
+              />
+
+              <button type="submit" class="add-button">Add Item</button>
+            </div>
+          </form>
+
+          <div class="list-heading">
+            <h3>My Items</h3>
+            <button type="button" id="clear-button" class="clear-button">
+              Clear All
+            </button>
+          </div>
+
+          <ul id="item-list" class="item-list" aria-label="Todo items"></ul>
+
+          <p id="item-counter" class="counter" aria-live="polite">
+            Total items: 0
+          </p>
+        </section>
+
+        <footer class="profile-footer">
+          <p>Peshawar, Khyber Pakhtunkhwa, Pakistan</p>
+
+          <div class="profile-links">
+            <a href="mailto:ib.afridi.cs@gmail.com">Email</a>
+            <a
+              href="https://ib-afridi.netlify.app"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Portfolio
+            </a>
+            <a
+              href="https://github.com/afridi017"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://linkedin.com/in/ishaqafridi017"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>IB Afridi | DOM Assignment #8</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <main class="page">
+      <article class="card">
+        <header class="profile-header">
+          <p class="assignment-label">JavaScript DOM · Assignment #8</p>
+
+          <h1>IB AFRIDI</h1>
+
+          <p class="profile-title">
+            Cybersecurity Enthusiast · Web Developer · Python Tool Developer
+          </p>
+        </header>
+
+        <section aria-labelledby="storage-title">
+          <h2 id="storage-title">Local Storage Demo</h2>
+
+          <p class="intro">
+            Save a name in this browser and try the persistent dark mode.
+          </p>
+
+          <div class="name-field">
+            <label for="name-input">Enter your name</label>
+
+            <div class="input-row">
+              <input
+                type="text"
+                id="name-input"
+                name="name"
+                placeholder="e.g., IB Afridi"
+                autocomplete="name"
+                maxlength="80"
+              />
+
+              <button
+                type="button"
+                id="save-name-button"
+                class="button primary-button"
+              >
+                Save Name
+              </button>
+            </div>
+          </div>
+
+          <div class="saved-card">
+            <span class="saved-label">Saved name:</span>
+            <p id="saved-name" class="saved-name" aria-live="polite"></p>
+          </div>
+
+          <p
+            id="status-message"
+            class="status-message"
+            role="status"
+            aria-live="polite"
+          ></p>
+
+          <div class="button-row">
+            <button
+              type="button"
+              id="remove-name-button"
+              class="button secondary-button"
+            >
+              Remove Name
+            </button>
+
+            <button
+              type="button"
+              id="dark-mode-button"
+              class="button secondary-button"
+              aria-pressed="false"
+            >
+              Toggle Dark Mode
+            </button>
+
+            <button
+              type="button"
+              id="clear-data-button"
+              class="button danger-button"
+            >
+              Clear All Data
+            </button>
+          </div>
+
+          <p class="storage-note">
+            This demo saves data in your browser only; it does not send it to a
+            server.
+          </p>
+        </section>
+
+        <footer class="profile-footer">
+          <p>Peshawar, Khyber Pakhtunkhwa, Pakistan</p>
+
+          <div class="profile-links">
+            <a href="mailto:ib.afridi.cs@gmail.com">Email</a>
+            <a
+              href="https://ib-afridi.netlify.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Portfolio</a
+            >
+            <a
+              href="https://github.com/afridi017"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+            <a
+              href="https://linkedin.com/in/ishaqafridi017"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+          </div>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>
